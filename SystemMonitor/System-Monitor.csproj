@@ -34,8 +34,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <ApplicationIcon>
-    </ApplicationIcon>
+    <ApplicationIcon>app.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -90,6 +89,7 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\Icons\app.png" />
     <Resource Include="Assets\Icons\back.png" />
     <Resource Include="Assets\Icons\cpu.png" />
     <Resource Include="Assets\Icons\disk.png" />
@@ -104,13 +104,12 @@
     <Resource Include="Assets\Icons\usage.png" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="Assets\Icons\app.png" />
-  </ItemGroup>
-  <ItemGroup>
     <Resource Include="Assets\Icons\more.png" />
     <Resource Include="Assets\Icons\processes.png" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Resource Include="app.ico" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.

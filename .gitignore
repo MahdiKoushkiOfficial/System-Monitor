@@ -5,3 +5,4 @@ obj/
 *.sdf
 ipch/
 .vs/
+installer/Output/
