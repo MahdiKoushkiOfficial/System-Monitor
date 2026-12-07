@@ -8,7 +8,11 @@ System Monitor shows live CPU, RAM, disk, and network usage, lets users open a l
 
 ![System Monitor Demo](SystemMonitor/Assets/gifs/demo.gif)
 
-![System Usage Dark Mode](SystemMonitor/Assets/screenshots/system-usage-dark.png)
+## Download
+
+Download the latest installer from the [Releases page](https://github.com/MahdiKoushkiOfficial/System-Monitor/releases/latest).
+
+Requires Windows with .NET Framework 4.5 or higher.
 
 # Screenshots
 

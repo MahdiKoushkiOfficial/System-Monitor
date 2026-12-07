@@ -1,8 +1,22 @@
+# Visual Studio / .NET
+.vs/
 bin/
 obj/
 *.suo
 *.user
 *.sdf
 ipch/
-.vs/
+
+# App secrets & local files (never commit signing keys or machine paths)
+*.pfx
+
+# Build outputs
 installer/Output/
+
+# Editor/OS junk
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
