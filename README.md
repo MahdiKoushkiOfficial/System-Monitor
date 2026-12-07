@@ -4,15 +4,15 @@ A desktop system monitoring application built with C# and WPF.
 
 System Monitor shows live CPU, RAM, disk, and network usage, lets users open a live chart for each resource, lists the most active processes, and displays detailed hardware specifications with a modern desktop interface and dark and light modes.
 
-## Demo
-
-![System Monitor Demo](SystemMonitor/Assets/gifs/demo.gif)
-
 ## Download
 
 Download the latest installer from the [Releases page](https://github.com/MahdiKoushkiOfficial/System-Monitor/releases/latest).
 
 Requires Windows with .NET Framework 4.5 or higher.
+
+## Demo
+
+![System Monitor Demo](SystemMonitor/Assets/gifs/demo.gif)
 
 # Screenshots
 
